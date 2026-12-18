@@ -1,0 +1,4 @@
+product_id,product_name,cost_price,current_price,stock_left,competitor_price
+P001,Samsung Galaxy S24,24000,30000,12,28500
+P002,Apple MacBook Air,70000,85000,35,88000
+P003,Sony Headphones,3200,5000,6,4800

@@ -1,0 +1,22 @@
+date,product_id,product_name,units_sold,selling_price
+2026-12-01,P001,Samsung Galaxy S24,5,30000
+2026-12-02,P001,Samsung Galaxy S24,7,30000
+2026-12-03,P001,Samsung Galaxy S24,8,30000
+2026-12-04,P001,Samsung Galaxy S24,4,30000
+2026-12-05,P001,Samsung Galaxy S24,9,30000
+2026-12-06,P001,Samsung Galaxy S24,10,30000
+2026-12-07,P001,Samsung Galaxy S24,8,35000
+2026-12-01,P002,Apple MacBook Air,3,85000
+2026-12-02,P002,Apple MacBook Air,4,85000
+2026-12-03,P002,Apple MacBook Air,2,85000
+2026-12-04,P002,Apple MacBook Air,5,85000
+2026-12-05,P002,Apple MacBook Air,4,85000
+2026-12-06,P002,Apple MacBook Air,6,85000
+2026-12-07,P002,Apple MacBook Air,5,85000
+2026-12-01,P003,Sony Headphones,10,5000
+2026-12-02,P003,Sony Headphones,12,5000
+2026-12-03,P003,Sony Headphones,9,5000
+2026-12-04,P003,Sony Headphones,15,5000
+2026-12-05,P003,Sony Headphones,14,5000
+2026-12-06,P003,Sony Headphones,18,5000
+2026-12-07,P003,Sony Headphones,16,5000
