@@ -1,5 +1,6 @@
 import pandas as pd
 from pathlib import Path
+from pricing_tools import calculate_profit, suggest_price
 
 # Get the location of our main project folder
 project_directory = Path(__file__).resolve().parent
@@ -29,3 +30,15 @@ demand["avg_daily_sales"] = demand["avg_daily_sales"].round(3)
 summary = pd.merge(products_df, demand)
 
 print(summary.to_string(index=True))
+
+print("\n--- PricePilot AI Recommendations ---")
+
+for _,row in summary.iterrows():
+    profit = calculate_profit(row["cost_price"],row["current_price"])
+    new_price,reason = suggest_price(row["cost_price"],row["current_price"],row["stock_left"],row["competitor_price"],row["avg_daily_sales"],)
+
+    print(f"\nProduct: {row['product_name']} ({row['product_id']})")
+    print(f"Current Price: {row['current_price']} | Profit per unit: {profit}")
+    print(f"Suggested Price: {new_price} | Reason: {reason}")
+
+
